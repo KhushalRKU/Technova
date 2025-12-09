@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="240" height="60" viewBox="0 0 240 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Technova Electronics Store">
+  <rect width="240" height="60" fill="#0066CC" rx="6"/>
+  <text x="20" y="38" font-family="Verdana, Arial, Helvetica, sans-serif" font-size="20" fill="#ffffff">Technova</text>
+  <circle cx="190" cy="30" r="14" fill="#FF6B35"/>
+  <text x="182" y="36" font-family="Verdana, Arial, Helvetica, sans-serif" font-size="12" fill="#ffffff">E</text>
+</svg>

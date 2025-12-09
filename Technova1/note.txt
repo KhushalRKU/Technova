@@ -1,0 +1,3 @@
+Admin: admin@technova.com / admin123
+Editor: editor@technova.com / editor123
+User: customer@technova.com / customer123

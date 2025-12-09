@@ -1,0 +1,5 @@
+[01-Dec-2025 13:58:51 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'field list' in C:\xampp\htdocs\php\Technova1\setup_admin.php:90
+Stack trace:
+#0 C:\xampp\htdocs\php\Technova1\setup_admin.php(90): mysqli->prepare('INSERT INTO adm...')
+#1 {main}
+  thrown in C:\xampp\htdocs\php\Technova1\setup_admin.php on line 90
